@@ -47,4 +47,4 @@ Steam location. Copy the resulting DLL into `BepInEx/plugins/`.
 
 ## Status
 
-v0.1.0 — untested in game.
+v0.1.0 — tested and working in game.
